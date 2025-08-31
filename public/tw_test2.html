@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="OO ">
+  <meta name="copyright" content="OO Corp. All rights reserved.">
+  <meta name="description" content="OO">
+  <meta name="keywords" content="OO">
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.png">
+  <link rel="apple-touch-icon-precomposed" href="favicon_180.png">
+  <link rel="icon" href="favicon.ico">
+
+  <link rel="stylesheet" href="../dist/output.css">
+  <!-- 아래 내용은 tailwind.config에 넣어야 적용됌 -->
+  <script>
+    tailwind.config = {
+      theme: {
+        contaniner:{
+          center: true,
+          padding: '2rem',
+        },
+      },
+    };
+  </script>
+  <title>테일윈드 연습장</title>
+</head>
+<body>
+   <div class="min-h-screen bg-gray-100 flex justify-center items-center">
+      <div class="bg-white p-8 rounded-lg shadow-md">
+        <h1 class="text-[60px] font-bold text-blue-950 mb-2">Hello, Tailwind!</h1>
+        <p class="text-gray-300 mb-4">지금부터 다양한 Tailwind CSS 유틸리티 클래스를 자유롭게 사용할 수 있어요.</p>
+        <button class="bg-red-500 text-white py-2 px-4 rounded hover:bg-blue-700 transition">테일윈드 테스트 버튼</button>
+      </div>
+    </div>
+    <!-- 타이포그래피
+    <article class="max-w-xl mx-auto mt-10 p-6 bg-white rounded-lg shadow-md">
+  <h1 class="text-3xl font-bold mb-4">타이포그래피 스타일링 예시</h1>
+  <p class="text-lg leading-relaxed mb-6">
+    Tailwind CSS를 사용하면 간단하게 텍스트의 스타일을 지정할 수 있습니다. 폰트 크기, 폰트 두께, 텍스트 정렬, 라인 높이 등을 유틸리티 클래스로 지정하여 간결하고 유지 관리가 쉬운 스타일링을 할 수 있습니다.
+  </p>
+  <p class="text-lg font-bold text-blue-500">
+    예시 블로그 포스트 내용입니다.
+  </p>
+</article>-->
+  <!-- contanier
+   <div class="container max-w-lg p-4 bg-green-100 h-screen my-10 mx-auto">
+    <span class="text-green-800 text-lg">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Praesentium minima voluptate consequuntur, ducimus distinctio qui, tempora repudiandae doloremque sapiente tenetur velit non? Esse harum expedita enim sequi ab totam consectetur!</span>
+   </div>-->
+
+</body>
+</html>
